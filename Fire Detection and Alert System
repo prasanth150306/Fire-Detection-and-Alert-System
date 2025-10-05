@@ -1,0 +1,15 @@
+int flame=A0, buzz=8;
+void setup(){
+  pinMode(buzz,OUTPUT);
+  Serial.begin(9600);
+}
+void loop(){
+  int fire=analogRead(flame);
+  if(fire<400){
+    digitalWrite(buzz,HIGH);
+    Serial.println("FIRE DETECTED!");
+  }else{
+    digitalWrite(buzz,LOW);
+  }
+  delay(500);
+}
